@@ -763,5 +763,41 @@
     "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-27/2015.jpg",
     "promptText": "Use the uploaded adult woman photo as the only identity reference. Preserve her exact recognizable face, eyes, brows, nose, lips, jawline, skin tone, age, hairline, and natural proportions. Create a loose editorial bridal portrait in an ivory-and-yellow embroidered lehenga beside dense marigold strings, with her placed in the right third of an intentionally asymmetric composition and generous negative space on the left. Give her a relaxed downward gaze and softly clasped hands; keep jewelry refined and believable. Use side window light with patterned leaf shadows, an 85mm portrait lens, shallow depth of field, vertical 3:4 framing, warm saffron-and-cream color grade, fine textile detail, natural skin texture, subtle analogue grain, and high-end Indian wedding realism. No text, watermark, extra people, distorted fingers, or over-retouching.",
     "trending": true
+  },
+  {
+    "id": "2063",
+    "title": "Bridal Kalire Motion Close-Up",
+    "category": "Wedding",
+    "subcategory": "Bridal",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-29/2063.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve correct face-to-body pairing and the same people. Create a close Indian bridal portrait in an ivory-red lehenga as she raises both gold kalire and lets them swing through the foreground. Keep her face tack sharp with a soft joyful gaze while the jewelry carries controlled motion blur. Use warm dressing-room light, an 85mm waist-up composition, shallow depth, crisp mehendi and fabric detail, restrained gold-red color, and premium candid bridal editorial styling. Render exact 3:4 vertical high-resolution photographic realism with natural pores, convincing materials, coherent shadows, and anatomically accurate hands. No text, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, or distorted limbs.",
+    "trending": true
+  },
+  {
+    "id": "2064",
+    "title": "Groom-Squad Lift Candid",
+    "category": "Wedding",
+    "subcategory": "Groom",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-29/2064.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve correct face-to-body pairing and the same people. Create a spontaneous courtyard celebration in which exactly four adult groom friends briefly lift the groom. Dress the groom in ivory with emerald accents and the friends in coordinated ivory and jewel tones. Keep every face distinct and sharp amid falling flower petals, natural laughter, and bright heritage architecture. Use a 35mm documentary frame, energetic diagonal composition, daylight with soft fill, and realistic group anatomy. Render exact 3:4 vertical high-resolution photographic realism with natural pores, convincing materials, coherent shadows, and anatomically accurate hands. No text, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, or distorted limbs.",
+    "trending": true
+  },
+  {
+    "id": "2067",
+    "title": "Bridal Makeup Final-Touch Mirror",
+    "category": "Wedding",
+    "subcategory": "Bridal",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-29/2067.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve correct face-to-body pairing and the same people. Create a final-touch bridal makeup portrait at an elegant vanity. A makeup artist applies a precise lip touch while the adult bride's face remains unobstructed and clearly reflected in the mirror. Dress her in ivory-gold wedding attire with refined jewelry. Use warm window light, an 85mm beauty composition, realistic tools and hands, controlled highlights, crisp eyes, and luxurious but natural bridal skin detail. Render exact 3:4 vertical high-resolution photographic realism with natural pores, convincing materials, coherent shadows, and anatomically accurate hands. No text, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, or distorted limbs.",
+    "trending": true
+  },
+  {
+    "id": "2070",
+    "title": "Floral-Jewellery Haldi Editorial",
+    "category": "Wedding",
+    "subcategory": "Pre-Wedding",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-29/2070.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve correct face-to-body pairing and the same people. Create a playful haldi editorial portrait of the adult woman in a bright yellow outfit with fresh floral jewelry. Seat her against an intentionally asymmetric arrangement of marigolds and banana leaves, hands relaxed, with a confident cheerful gaze. Use direct softened flash mixed with daylight, an 85mm portrait frame, saturated but believable yellow-green color, crisp flowers and skin, and modern pre-wedding magazine styling. Render exact 3:4 vertical high-resolution photographic realism with natural pores, convincing materials, coherent shadows, and anatomically accurate hands. No text, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, or distorted limbs.",
+    "trending": true
   }
 ]

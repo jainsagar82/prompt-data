@@ -1438,5 +1438,14 @@
     "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-27/2019.jpg",
     "promptText": "Use the uploaded two-person reference as the only identity reference. Preserve both people's exact recognizable faces, facial structures, skin tones, ages, hair, and natural proportions; keep the same pair. Create a relaxed Tamil wedding guest portrait while they walk beside a carved temple corridor: one wears an ivory veshti and shirt with a thin gold border, the other a rich purple silk saree with traditional gold jewelry and jasmine in her hair. Let them glance at each other mid-step rather than pose directly. Use open-shade daylight, a 50mm lens, vertical 3:4 full-length composition, temple stone texture, restrained festive color, true skin tones, gentle background separation, and elegant documentary realism. No text, watermark, religious text overlays, extra people in focus, duplicated faces, or distorted hands.",
     "trending": true
+  },
+  {
+    "id": "2068",
+    "title": "Late-Night Chaat Counter Couple",
+    "category": "Couples",
+    "subcategory": "Celebrations",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-29/2068.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve correct face-to-body pairing and the same people. Create a late-night Indian wedding chaat-counter candid of the same adult couple sharing one small plate and laughing together. Dress them in navy and blush festive outfits beneath exposed warm food-stall bulbs, with guests blurred behind. Use a 35mm eye-level documentary frame, believable food and hands, lively warm color, slight background motion, and authentic reception-afterparty energy. Render exact 3:4 vertical high-resolution photographic realism with natural pores, convincing materials, coherent shadows, and anatomically accurate hands. No text, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, or distorted limbs.",
+    "trending": true
   }
 ]
