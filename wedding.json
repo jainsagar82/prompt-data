@@ -817,5 +817,23 @@
     "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-11-30/2088.jpg",
     "promptText": "Use the uploaded reference photo as the only identity reference. Preserve each referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve every person's correct face-to-body pairing and the same number of people. Create a close Indian bridal side-profile by a jali window wearing an oversized pearl nath with delicate chain, ivory-gold veil, face recognizable and unobscured, soft window rim light, restrained regal color, ultra-real jewelry texture. Photograph with a 85mm lens, tight side-profile composition, deliberate subject separation, controlled highlights, and a color grade faithful to the described environment. Keep the subject's identity clearly readable and expression natural. Render exact 3:4 vertical high-resolution photographic realism with authentic skin pores, believable fabric and object textures, anatomically accurate hands, coherent reflections and shadows, and refined editorial color. No text, numerals, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, warped objects, or distorted limbs.",
     "trending": true
+  },
+  {
+    "id": "2103",
+    "title": "Bridal Emergency-Kit Check",
+    "category": "Wedding",
+    "subcategory": "Bridal",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-01/2103.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve every referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve the same number of people and each person's correct face-to-body pairing. Create an Indian bride in a ruby lehenga seated at a vanity checking a compact unbranded bridal emergency kit with safety pins, tissues, lipstick and thread arranged neatly, face clearly visible, soft morning window light, elegant preparation documentary. Photograph with a 50mm lens, three-quarter seated vanity composition, deliberate subject separation, controlled highlights, realistic pose and object interaction, and camera-level detail suited to the described scene. Keep every referenced identity clearly readable and the expression natural. Render exact 3:4 vertical high-resolution photographic realism with authentic skin pores, believable materials, anatomically accurate hands, coherent reflections and shadows, and a refined environment-appropriate color grade. No text, numerals, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, warped objects, or distorted limbs.",
+    "trending": true
+  },
+  {
+    "id": "2104",
+    "title": "Groom Sehra Final Mirror Check",
+    "category": "Wedding",
+    "subcategory": "Groom",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-01/2104.jpg",
+    "promptText": "Use the uploaded reference photo as the only identity reference. Preserve every referenced adult's exact recognizable facial structure, eyes, brows, nose, lips, jawline, skin tone, hairstyle, apparent age, distinctive features, and natural body proportions; for groups preserve the same number of people and each person's correct face-to-body pairing. Create an Indian groom in an ivory sherwani making a final adjustment to his floral sehra before an antique mirror, full face visible beside the strands rather than obscured, warm heritage-room light, restrained regal wedding editorial. Photograph with a 50mm lens, mirror-aware three-quarter composition, deliberate subject separation, controlled highlights, realistic pose and object interaction, and camera-level detail suited to the described scene. Keep every referenced identity clearly readable and the expression natural. Render exact 3:4 vertical high-resolution photographic realism with authentic skin pores, believable materials, anatomically accurate hands, coherent reflections and shadows, and a refined environment-appropriate color grade. No text, numerals, logos, watermark, identity alteration, extra or duplicated people, face merging, plastic skin, warped objects, or distorted limbs.",
+    "trending": true
   }
 ]
