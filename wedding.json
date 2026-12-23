@@ -1060,5 +1060,113 @@
     "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-18/2449.jpg",
     "promptText": "Transform the supplied reference photo into An Indian bride in a richly embroidered but unbranded ivory-and-rose lehenga during the final makeup touch, eyes gently closed while a makeup artist sprays a fine setting mist and an attendant holds the sheer veil clear, realistic bridal skin and jewelry, dressing-room mirror lights forming soft bokeh, precise hands, luminous flattering key light, editorial preparation portrait, 85mm lens. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 35mm f/2.8 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
     "trending": true
+  },
+  {
+    "id": "2565",
+    "title": "Sunlit Indian Civil Wedding Portrait",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2565.jpg",
+    "promptText": "Using the supplied reference images, show a newly married couple walking out of an airy modern civic courtyard; dress one in ivory silk saree with a simple bouquet, the other in a tailored navy suit and subtle boutonniere. Capture their private sideways smiles and natural walking gesture, 50mm full-frame portrait, clean late-morning daylight, airy architectural lines and neutral film tones. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": true
+  },
+  {
+    "id": "2566",
+    "title": "Coastal Temple Colonnade Wedding",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2566.jpg",
+    "promptText": "Using the supplied reference images, create an early morning South Indian wedding portrait along a coastal stone temple colonnade. Dress the pair in an off-white silk veshti and understated cream shirt, and a rich rust-red Kanjeevaram-style saree with elegant gold jewelry. Frame them walking hand in hand, gaze gently lowered; use 35mm environmental depth, cool sea air, warm stone and soft sun. Respect the sacred setting. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2567",
+    "title": "Punjabi Reception Laughing Candid",
+    "category": "Wedding",
+    "subcategory": "Celebrations",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2567.jpg",
+    "promptText": "Using the supplied reference images, make a joyful Punjabi wedding reception portrait with the pair laughing spontaneously underneath a red-rose canopy. One wears a richly embroidered deep red bridal outfit with traditional jewelry, the other an ivory wedding sherwani and red turban. Show upper bodies, natural smiles and a little movement, 50mm on-camera bounced flash with warm ambient string lights, rich red and gold tones. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": true
+  },
+  {
+    "id": "2568",
+    "title": "Maharashtrian Floral Wedding Glance",
+    "category": "Wedding",
+    "subcategory": "Ceremonies",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2568.jpg",
+    "promptText": "Using the supplied reference images, depict a Marathi wedding couple seated together in a festive pavilion looking warmly at each other. Use emerald and maroon nauvari-style bridal silk, gold jewelry, cream-and-gold groom attire and a traditional groom turban, with tasteful suspended white and red flowers. Center the faces at eye level, 70mm portrait lens, diffuse daylight, balanced rich greens, gold and crimson. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2570",
+    "title": "Pastel Arch Nikah Couple Portrait",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2570.jpg",
+    "promptText": "Using the supplied reference images, show a graceful adult wedding couple beneath an intricately patterned geometric arch with soft architectural daylight. Style them in cream embroidered sherwani and a modest blush-pink formal bridal ensemble with a draped head covering. Capture the pair standing close with relaxed hands, warm eye contact; use 85mm portrait framing, pale cream and rose tones. Keep attire and setting culturally respectful. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2571",
+    "title": "Sandstone Stepwell Pre-Wedding",
+    "category": "Wedding",
+    "subcategory": "Pre-Wedding",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2571.jpg",
+    "promptText": "Using the supplied reference images, place the adult couple on a historic Rajasthan-inspired sandstone stepwell terrace with safely positioned seating. Dress one in a rich burgundy embroidered lehenga, the other in a cream achkan with discreet gold details. One sits while the other rests nearby, their gaze candid and affectionate. Use 35mm architectural composition with repeating sandstone geometry, diffuse golden light and deep maroon accents. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2572",
+    "title": "Goan Beach Christian Wedding",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2572.jpg",
+    "promptText": "Using the supplied reference images, create a seafront wedding portrait on a quiet Goan beach, one partner in a breezy ivory gown holding a small bouquet, the other in a light linen suit. They walk barefoot together on firm damp sand with a distant white church-inspired building, wind catching the veil. Use 50mm soft coastal daylight, real sand texture and a pastel blue-green sea. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2573",
+    "title": "Downtown Courthouse Elopement",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2573.jpg",
+    "promptText": "Using the supplied reference images, create a modern US city elopement portrait just outside a historic civic building. Style one spouse in a chic ivory tailored jumpsuit holding white flowers and the other in a charcoal suit, walking side by side down broad stone steps with spontaneous smiles. Use a 35mm documentary editorial lens, natural side daylight, restrained cream and charcoal palette. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": true
+  },
+  {
+    "id": "2576",
+    "title": "Art Deco Elevator Wedding Editorial",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2576.jpg",
+    "promptText": "Using the supplied reference images, recreate the couple as stylish newlyweds inside a polished brass art deco elevator. Dress one partner in a minimalist ivory satin gown and the other in a classic black tuxedo. Pose them shoulder to shoulder with subtle hands, composed glances and a sense of intimacy; use 50mm direct fashion flash balanced with warm reflected brass, sharp black-white contrast and controlled highlights. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": true
+  },
+  {
+    "id": "2579",
+    "title": "Desert Adobe Arch Elopement",
+    "category": "Wedding",
+    "subcategory": "Pre-Wedding",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2579.jpg",
+    "promptText": "Using the supplied reference images, create a Southwest US desert wedding editorial beneath a terracotta adobe arch. Dress one spouse in a flowing ivory dress with a bouquet of cream florals, the other in a light sand-colored linen suit. Pose close together in a relaxed side-by-side composition. Use 50mm golden reflected light, richly textured plaster, muted clay and ivory color grading, natural skin detail. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2580",
+    "title": "British Glasshouse Garden Wedding",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2580.jpg",
+    "promptText": "Using the supplied reference images, show newlyweds in a Victorian-style garden conservatory under glass panes, with lush botanical foliage and diffused daylight. Dress one in a simple silk wedding gown and the other in a black tuxedo. Capture their gentle foreheads-close moment, relaxed posture and natural expressions. Use an 85mm medium portrait, verdant greens, soft ivory highlights and airy editorial finish. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
+  },
+  {
+    "id": "2582",
+    "title": "Snowy Old Montreal Wedding Walk",
+    "category": "Wedding",
+    "subcategory": "Couples",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-23/2582.jpg",
+    "promptText": "Using the supplied reference images, create a winter city wedding portrait on a snowy historic Montreal-inspired street with elegant old stone facades and a distant dome. Style one spouse in an ivory wedding gown and warm pale wrap, the other in an elegant dark overcoat and suit. They stroll hand in hand while sharing a smile; use 50mm snowy diffused daylight, restrained dark and ivory grading, crisp details. Use the uploaded reference photo(s) solely to guide each adult's recognizable facial geometry, natural skin tone, apparent age, hairstyle and distinguishing features. Keep the two identities separate; do not swap, merge, idealize or materially change faces. Maintain natural body proportions and anatomically plausible hands, authentic fabrics and physically consistent lighting. Compose as a premium vertical 3:4 photograph, with clear faces, believable pose, sharp subject detail and coherent background depth. Avoid text, logos, watermarks, artifacts, extra people in the foreground and artificial plastic skin. Results depend on the image model.",
+    "trending": false
   }
 ]
