@@ -1,5 +1,41 @@
 [
   {
+    "id": "2602",
+    "title": "Christmas Snowflake Fairycore Portrait",
+    "category": "Fantasy",
+    "subcategory": "Enchanted Nature",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-24/2602.jpg",
+    "promptText": "Transform the uploaded adult reference photograph into a single original cinematic or fantasy-inspired photographic portrait. Use the reference as the sole identity guide: retain the subject's recognizable facial geometry, eye shape and color, nose, lips, jawline, natural skin tone, apparent age, hairline, hairstyle and distinguishing features. Do not replace the face, change ethnicity, idealize facial proportions, or erase natural texture. Adapt the following styling to suit the reference subject rather than replacing them with a new model. A Black Canadian woman in an ice-blue tulle dress and soft silver embroidered cape, wearing subtle pearl star hairpins and face glitter, snowflakes suspended in a luminous frosted greenhouse, chest-up 85mm portrait, lavender and icy blue light, natural skin texture. Recreate the described clothing, environment, pose and framing while keeping the subject's face clearly visible; maintain authentic garment textures, consistent reflections and shadows, plausible anatomy and five fingers on each visible hand. Use restrained depth of field and sharp eye focus, realistic skin pores, nuanced highlights, and high quality photographic detail. For fantasy details, keep magical elements visually separate from the subject's face and render their illumination and reflections consistently. Deliver one vertical 3:4 portrait with comfortable edge spacing, no added text, logos, watermarks, borders, collage, extra foreground people, extra limbs or distorted hands. Results depend on the image model and uploaded reference quality.",
+    "trending": true
+  },
+  {
+    "id": "2601",
+    "title": "Christmas Eve Cinema Marquee Portrait",
+    "category": "Cinematic",
+    "subcategory": "Vintage Cinema",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-24/2601.jpg",
+    "promptText": "Transform the uploaded adult reference photograph into a single original cinematic or fantasy-inspired photographic portrait. Use the reference as the sole identity guide: retain the subject's recognizable facial geometry, eye shape and color, nose, lips, jawline, natural skin tone, apparent age, hairline, hairstyle and distinguishing features. Do not replace the face, change ethnicity, idealize facial proportions, or erase natural texture. Adapt the following styling to suit the reference subject rather than replacing them with a new model. A British woman in a red wool coat and black beret, outside a small vintage neighborhood cinema with abstract festive bulbs and snow dusting the pavement, glancing over shoulder, medium 50mm portrait, warm amber marquee against blue dusk, subtle 35mm grain, no readable signs. Recreate the described clothing, environment, pose and framing while keeping the subject's face clearly visible; maintain authentic garment textures, consistent reflections and shadows, plausible anatomy and five fingers on each visible hand. Use restrained depth of field and sharp eye focus, realistic skin pores, nuanced highlights, and high quality photographic detail. For fantasy details, keep magical elements visually separate from the subject's face and render their illumination and reflections consistently. Deliver one vertical 3:4 portrait with comfortable edge spacing, no added text, logos, watermarks, borders, collage, extra foreground people, extra limbs or distorted hands. Results depend on the image model and uploaded reference quality.",
+    "trending": true
+  },
+  {
+    "id": "2592",
+    "title": "Christmas Fairycore Poinsettia Portrait",
+    "category": "Fantasy",
+    "subcategory": "Enchanted Nature",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-24/2592.jpg",
+    "promptText": "Transform the uploaded adult reference photograph into a single original cinematic or fantasy-inspired photographic portrait. Use the reference as the sole identity guide: retain the subject's recognizable facial geometry, eye shape and color, nose, lips, jawline, natural skin tone, apparent age, hairline, hairstyle and distinguishing features. Do not replace the face, change ethnicity, idealize facial proportions, or erase natural texture. Adapt the following styling to suit the reference subject rather than replacing them with a new model. An Indian woman in deep wine velvet dress with delicate gold embroidery, tiny botanical leaf hair clips and subtle face glitter, amid oversized red poinsettia leaves and softly glowing tiny lights in a magical glasshouse, waist-up portrait, 85mm, muted burgundy, evergreen, golden rim light. Recreate the described clothing, environment, pose and framing while keeping the subject's face clearly visible; maintain authentic garment textures, consistent reflections and shadows, plausible anatomy and five fingers on each visible hand. Use restrained depth of field and sharp eye focus, realistic skin pores, nuanced highlights, and high quality photographic detail. For fantasy details, keep magical elements visually separate from the subject's face and render their illumination and reflections consistently. Deliver one vertical 3:4 portrait with comfortable edge spacing, no added text, logos, watermarks, borders, collage, extra foreground people, extra limbs or distorted hands. Results depend on the image model and uploaded reference quality.",
+    "trending": true
+  },
+  {
+    "id": "2591",
+    "title": "Goa Christmas Eve Bicycle Portrait",
+    "category": "Cinematic",
+    "subcategory": "Movie Moments",
+    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-24/2591.jpg",
+    "promptText": "Transform the uploaded adult reference photograph into a single original cinematic or fantasy-inspired photographic portrait. Use the reference as the sole identity guide: retain the subject's recognizable facial geometry, eye shape and color, nose, lips, jawline, natural skin tone, apparent age, hairline, hairstyle and distinguishing features. Do not replace the face, change ethnicity, idealize facial proportions, or erase natural texture. Adapt the following styling to suit the reference subject rather than replacing them with a new model. An Indian man in cream linen shirt and forest-green trousers beside a vintage bicycle with a small wrapped gift on the carrier outside pastel Goan houses decorated with glowing paper lanterns, relaxed three-quarter stance, 35mm, warm dusk lights and blue sky. Recreate the described clothing, environment, pose and framing while keeping the subject's face clearly visible; maintain authentic garment textures, consistent reflections and shadows, plausible anatomy and five fingers on each visible hand. Use restrained depth of field and sharp eye focus, realistic skin pores, nuanced highlights, and high quality photographic detail. For fantasy details, keep magical elements visually separate from the subject's face and render their illumination and reflections consistently. Deliver one vertical 3:4 portrait with comfortable edge spacing, no added text, logos, watermarks, borders, collage, extra foreground people, extra limbs or distorted hands. Results depend on the image model and uploaded reference quality.",
+    "trending": true
+  },
+  {
     "id": "2581",
     "title": "Christmas Morning Couple Portrait",
     "category": "Couples",
@@ -1311,42 +1347,6 @@
     "subcategory": "Streetwear",
     "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-17/2442.jpg",
     "promptText": "Transform the supplied reference photo into a winter street-style portrait paused on an entry bench while the subject wipes a white salt line from chunky snow boots, tailored coat and knit layers, practical cold-weather detail with crisp direct flash. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 70mm f/2.8 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
-    "trending": true
-  },
-  {
-    "id": "2403",
-    "title": "Red-White Scarf Party-Exit Check",
-    "category": "Fashion",
-    "subcategory": "Ethnic & Traditional",
-    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-16/2403.jpg",
-    "promptText": "Transform the supplied reference photo into an Indian woman in a red embroidered festive jacket and white draped scarf pausing at the apartment entry mirror before a Christmas party, one hand smoothing the scarf while shoes and a small evening bag wait nearby, contemporary Indian festive styling. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 50mm f/2 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
-    "trending": true
-  },
-  {
-    "id": "2404",
-    "title": "Rooftop Partner Hook-Step Freeze",
-    "category": "Social Media",
-    "subcategory": "Candid & Flash",
-    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-16/2404.jpg",
-    "promptText": "Transform the supplied reference photo into two Indian friends freezing mid-partner hook step on a city rooftop at sunset, mirrored shoulder turn and playful footwork, bright casual streetwear, energetic dance-reel framing without celebrity resemblance or branded clothing. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 35mm f/2.8 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
-    "trending": true
-  },
-  {
-    "id": "2405",
-    "title": "Vanity-Shelf Beauty Haul Sort",
-    "category": "Female",
-    "subcategory": "Studio & Editorial",
-    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-16/2405.jpg",
-    "promptText": "Transform the supplied reference photo into an Indian beauty creator sorting a fresh collection of unbranded lipstick, skincare and perfume items across a compact vanity shelf, holding two products at eye level to compare them, clean creator-studio lighting and honest haul-review mood. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 85mm f/2 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
-    "trending": true
-  },
-  {
-    "id": "2406",
-    "title": "Bridal Foundation Tone-Card Trial",
-    "category": "Wedding",
-    "subcategory": "Bridal",
-    "imageUrl": "https://raw.githubusercontent.com/jainsagar82/prompt-images/main/batches/2026-12-16/2406.jpg",
-    "promptText": "Transform the supplied reference photo into an Indian bride in preparation robes while a makeup artist compares three foundation tone cards beside her cheek in window light, unfinished bridal makeup, realistic skin texture, calm consultation and no product branding. Preserve the recognizable identity, facial geometry, skin tone, age, hairstyle cues, body proportions and distinguishing features of every referenced person; do not beautify them into a different person. Style clothing, accessories, grooming and environment exactly for this concept while keeping all garments and props physically plausible, culturally respectful and unbranded. Use a 50mm f/2.2 full-frame photographic look, selecting a vertical three-quarter, full-length or close portrait that clearly shows every face and the defining story details, with clean 3:4 composition, purposeful depth and no cropped joints. Direct natural, believable pose and eye line; use coherent key, fill and practical light with realistic shadow direction. Grade with rich but restrained color, accurate skin tones, fine highlight roll-off and subtle filmic contrast. Deliver premium photorealism with natural pores, individual hair strands, true textile and material texture, realistic hands and eyes, crisp subject detail, gentle depth of field and high dynamic range. No text, logos, watermarks, interface, collage, duplicate people, extra limbs, malformed fingers, plastic skin or fantasy anatomy.",
     "trending": true
   }
 ]
